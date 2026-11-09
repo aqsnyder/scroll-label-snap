@@ -1,0 +1,240 @@
+{
+ "widen": 1.8,
+ "margin": 0.05,
+ "groups": {
+  "A": {
+   "dropin": {
+    "reference": "traced",
+    "seed42": {
+     "reference": "traced",
+     "pooled": {
+      "diff": 0.005687903839181184,
+      "ci": [
+       -0.022759890871226582,
+       0.031161221039755927
+      ],
+      "widened": [
+       -0.0455181266395528,
+       0.05153987480021572
+      ],
+      "draws": 1000
+     },
+     "files": [
+      {
+       "file": "results/smooth_snap/s213127/score_A_s42.json",
+       "pixels": 1600295,
+       "diff": 0.022164151777491425,
+       "ci": [
+        -0.016766963561205803,
+        0.05934457543924928
+       ],
+       "widened": [
+        -0.04791185583216358,
+        0.08908891436865557
+       ]
+      },
+      {
+       "file": "results/smooth_snap/s214732/score_A_s42.json",
+       "pixels": 983768,
+       "diff": -0.021114001889037448,
+       "ci": [
+        -0.05651117468543594,
+        0.011705874059206174
+       ],
+       "widened": [
+        -0.08482891292255473,
+        0.037961774817801074
+       ]
+      }
+     ]
+    },
+    "seed43": {
+     "reference": "traced",
+     "pooled": {
+      "diff": 0.009330201616405572,
+      "ci": [
+       -0.019412815055998317,
+       0.038842308421305004
+      ],
+      "widened": [
+       -0.04240722839392143,
+       0.062451993865224556
+      ],
+      "draws": 1000
+     },
+     "files": [
+      {
+       "file": "results/smooth_snap/s213127/score_A_s43.json",
+       "pixels": 1600295,
+       "diff": 0.03529766775877963,
+       "ci": [
+        0.004237726792060926,
+        0.06824507084491067
+       ],
+       "widened": [
+        -0.020610225981314033,
+        0.09460299331381551
+       ]
+      },
+      {
+       "file": "results/smooth_snap/s214732/score_A_s43.json",
+       "pixels": 983768,
+       "diff": -0.032911064851207206,
+       "ci": [
+        -0.08412847097304829,
+        0.017310202962545897
+       ],
+       "widened": [
+        -0.12510239587052116,
+        0.057487217213548394
+       ]
+      }
+     ]
+    },
+    "reading": "no detectable difference at both seeds",
+    "largest_loss_not_excluded": 0.0455181266395528,
+    "no_loss_over_margin": true,
+    "per_file": [
+     {
+      "files": [
+       "results/smooth_snap/s213127/score_A_s42.json",
+       "results/smooth_snap/s213127/score_A_s43.json"
+      ],
+      "diffs": [
+       0.022164151777491425,
+       0.03529766775877963
+      ],
+      "reading": "no detectable difference at both seeds"
+     },
+     {
+      "files": [
+       "results/smooth_snap/s214732/score_A_s42.json",
+       "results/smooth_snap/s214732/score_A_s43.json"
+      ],
+      "diffs": [
+       -0.021114001889037448,
+       -0.032911064851207206
+      ],
+      "reading": "no detectable difference at both seeds"
+     }
+    ]
+   },
+   "smooth": {
+    "reference": "traced",
+    "seed42": {
+     "reference": "traced",
+     "pooled": {
+      "diff": 0.0012449080664194492,
+      "ci": [
+       -0.016907693316863412,
+       0.01798406507755345
+      ],
+      "widened": [
+       -0.0314297744234897,
+       0.031375390686460655
+      ],
+      "draws": 1000
+     },
+     "files": [
+      {
+       "file": "results/smooth_snap/s213127/score_A_s42.json",
+       "pixels": 1600295,
+       "diff": 0.0009612068579789579,
+       "ci": [
+        -0.024847386175807052,
+        0.024651845866148346
+       ],
+       "widened": [
+        -0.04549426060283586,
+        0.043604357072683855
+       ]
+      },
+      {
+       "file": "results/smooth_snap/s214732/score_A_s42.json",
+       "pixels": 983768,
+       "diff": 0.0017064047052217646,
+       "ci": [
+        -0.02295141915902646,
+        0.027341682755223518
+       ],
+       "widened": [
+        -0.04267767825042504,
+        0.047849905195224925
+       ]
+      }
+     ]
+    },
+    "seed43": {
+     "reference": "traced",
+     "pooled": {
+      "diff": 0.0022352517932297897,
+      "ci": [
+       -0.018253812549114196,
+       0.021720980699994778
+      ],
+      "widened": [
+       -0.03464506402298939,
+       0.037309563825406775
+      ],
+      "draws": 1000
+     },
+     "files": [
+      {
+       "file": "results/smooth_snap/s213127/score_A_s43.json",
+       "pixels": 1600295,
+       "diff": 0.0029551864296187835,
+       "ci": [
+        -0.020909330005044448,
+        0.02712867677350148
+       ],
+       "widened": [
+        -0.04000094315277503,
+        0.046467469048607636
+       ]
+      },
+      {
+       "file": "results/smooth_snap/s214732/score_A_s43.json",
+       "pixels": 983768,
+       "diff": 0.0010641344170393419,
+       "ci": [
+        -0.03082842957224072,
+        0.03652537701839851
+       ],
+       "widened": [
+        -0.056342480763664764,
+        0.06489437109948584
+       ]
+      }
+     ]
+    },
+    "reading": "no detectable difference at both seeds",
+    "largest_loss_not_excluded": 0.03464506402298939,
+    "no_loss_over_margin": true,
+    "per_file": [
+     {
+      "files": [
+       "results/smooth_snap/s213127/score_A_s42.json",
+       "results/smooth_snap/s213127/score_A_s43.json"
+      ],
+      "diffs": [
+       0.0009612068579789579,
+       0.0029551864296187835
+      ],
+      "reading": "no detectable difference at both seeds"
+     },
+     {
+      "files": [
+       "results/smooth_snap/s214732/score_A_s42.json",
+       "results/smooth_snap/s214732/score_A_s43.json"
+      ],
+      "diffs": [
+       0.0017064047052217646,
+       0.0010641344170393419
+      ],
+      "reading": "no detectable difference at both seeds"
+     }
+    ]
+   }
+  }
+ }
+}

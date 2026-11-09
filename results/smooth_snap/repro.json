@@ -1,0 +1,184 @@
+[
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s213127\\A1_traced.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s213127\\maps\\A_traced_s42.tif",
+  "same_shape": true,
+  "identical": true,
+  "max_abs_diff": 0
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s213127\\A1_traced.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s213127\\maps\\A_traced_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s214732\\A1_traced.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\A_traced_s42.tif",
+  "same_shape": true,
+  "identical": true,
+  "max_abs_diff": 0
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s214732\\A1_traced.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\A_traced_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s022814\\A1_traced.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s022814\\maps\\A_traced_s42.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s022814\\A1_traced.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s022814\\maps\\A_traced_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s213127\\B1_w056_fr0b_original.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s213127\\maps\\B_w056_fr0b_received_s42.tif",
+  "same_shape": true,
+  "identical": true,
+  "max_abs_diff": 0
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s213127\\B2_w056_fr0b_snapped_grid.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s213127\\maps\\B_w056_fr0b_dropin_s42.tif",
+  "same_shape": true,
+  "identical": true,
+  "max_abs_diff": 0
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s213127\\B1_w056_fr0b_original.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s213127\\maps\\B_w056_fr0b_received_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s213127\\B2_w056_fr0b_snapped_grid.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s213127\\maps\\B_w056_fr0b_dropin_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s214732\\B1_w055_fr0_original.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\B_w055_fr0_received_s42.tif",
+  "same_shape": true,
+  "identical": true,
+  "max_abs_diff": 0
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s214732\\B2_w055_fr0_snapped_grid.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\B_w055_fr0_dropin_s42.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s214732\\B1_w055_fr0_original.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\B_w055_fr0_received_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s214732\\B2_w055_fr0_snapped_grid.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\B_w055_fr0_dropin_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s214732\\B1_w056_fr0b_original.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\B_w056_fr0b_received_s42.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s214732\\B2_w056_fr0b_snapped_grid.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\B_w056_fr0b_dropin_s42.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s214732\\B1_w056_fr0b_original.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\B_w056_fr0b_received_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s214732\\B2_w056_fr0b_snapped_grid.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\B_w056_fr0b_dropin_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s022814\\B1_w058_fr0_original.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s022814\\maps\\B_w058_fr0_received_s42.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s022814\\B2_w058_fr0_snapped_grid.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s022814\\maps\\B_w058_fr0_dropin_s42.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s022814\\B1_w058_fr0_original.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s022814\\maps\\B_w058_fr0_received_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s022814\\B2_w058_fr0_snapped_grid.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s022814\\maps\\B_w058_fr0_dropin_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s022814\\B1_w063_fr0b_original.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s022814\\maps\\B_w063_fr0b_received_s42.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\42\\s022814\\B2_w063_fr0b_snapped_grid.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s022814\\maps\\B_w063_fr0b_dropin_s42.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s022814\\B1_w063_fr0b_original.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s022814\\maps\\B_w063_fr0b_received_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ },
+ {
+  "rerun": "D:\\vesuvius\\review_2026_11_archive\\ink_diag\\rerun_0841\\maps\\V1\\43\\s022814\\B2_w063_fr0b_snapped_grid.tif",
+  "fresh": "D:\\vesuvius\\smooth_snap\\s022814\\maps\\B_w063_fr0b_dropin_s43.tif",
+  "same_shape": true,
+  "identical": false,
+  "max_abs_diff": 1
+ }
+]

@@ -1,0 +1,66 @@
+{
+ "reference": {
+  "name": "traced",
+  "path": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\A_traced_s43.tif"
+ },
+ "renders": [
+  "D:\\vesuvius\\smooth_snap\\s214732\\A_traced.zarr",
+  "D:\\vesuvius\\smooth_snap\\s214732\\A_dropin.zarr",
+  "D:\\vesuvius\\smooth_snap\\s214732\\A_smooth.zarr"
+ ],
+ "pixels": 5378771,
+ "tile": 256,
+ "min_valid": 0.5,
+ "maps": {
+  "dropin": {
+   "path": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\A_dropin_s43.tif",
+   "identical": false,
+   "max_abs_difference": 135,
+   "pearson_r": 0.6725265463028395,
+   "whole_map": {
+    "mean_reference": 0.3672520387438458,
+    "mean": 0.35342591582104294,
+    "p99_reference": 0.7607843137254902,
+    "p99": 0.7568627450980392
+   },
+   "tiles": 88,
+   "d_p99_median": -0.007843137254901933,
+   "d_mean_median": -0.010594177246093711,
+   "abs_d_p99_median": 0.038529411764708754,
+   "share_tiles_d_p99_below_minus_0_02": 0.38636363636363635,
+   "share_tiles_d_p99_above_0_02": 0.26136363636363635,
+   "d_p99_percentiles": {
+    "5": -0.17745098039215682,
+    "25": -0.06862745098039214,
+    "50": -0.007843137254901933,
+    "75": 0.0235294117647058,
+    "95": 0.10450980392156856
+   }
+  },
+  "smooth": {
+   "path": "D:\\vesuvius\\smooth_snap\\s214732\\maps\\A_smooth_s43.tif",
+   "identical": false,
+   "max_abs_difference": 130,
+   "pearson_r": 0.8327875938097401,
+   "whole_map": {
+    "mean_reference": 0.3672520387438458,
+    "mean": 0.3725113034331507,
+    "p99_reference": 0.7607843137254902,
+    "p99": 0.7686274509803922
+   },
+   "tiles": 88,
+   "d_p99_median": 0.007843137254901988,
+   "d_mean_median": 0.0037618653452310413,
+   "abs_d_p99_median": 0.025490196078431393,
+   "share_tiles_d_p99_below_minus_0_02": 0.20454545454545456,
+   "share_tiles_d_p99_above_0_02": 0.3522727272727273,
+   "d_p99_percentiles": {
+    "5": -0.08490196078431367,
+    "25": -0.011764705882352927,
+    "50": 0.007843137254901988,
+    "75": 0.03529411764705881,
+    "95": 0.11490196078431358
+   }
+  }
+ }
+}

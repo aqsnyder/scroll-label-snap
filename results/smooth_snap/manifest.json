@@ -1,0 +1,48 @@
+{
+    "decide":  [
+                   "A",
+                   "smooth"
+               ],
+    "groups":  {
+                   "B":  {
+                             "42":  [
+                                        "D:\\vesuvius\\smooth_snap\\s213127\\score_B_w056_fr0b_s42.json",
+                                        "D:\\vesuvius\\smooth_snap\\s214732\\score_B_w055_fr0_s42.json",
+                                        "D:\\vesuvius\\smooth_snap\\s214732\\score_B_w056_fr0b_s42.json",
+                                        "D:\\vesuvius\\smooth_snap\\s022814\\score_B_w058_fr0_s42.json",
+                                        "D:\\vesuvius\\smooth_snap\\s022814\\score_B_w063_fr0b_s42.json"
+                                    ],
+                             "43":  [
+                                        "D:\\vesuvius\\smooth_snap\\s213127\\score_B_w056_fr0b_s43.json",
+                                        "D:\\vesuvius\\smooth_snap\\s214732\\score_B_w055_fr0_s43.json",
+                                        "D:\\vesuvius\\smooth_snap\\s214732\\score_B_w056_fr0b_s43.json",
+                                        "D:\\vesuvius\\smooth_snap\\s022814\\score_B_w058_fr0_s43.json",
+                                        "D:\\vesuvius\\smooth_snap\\s022814\\score_B_w063_fr0b_s43.json"
+                                    ]
+                         },
+                   "A_vs_dropin":  {
+                                       "42":  [
+                                                  "D:\\vesuvius\\smooth_snap\\s213127\\score_A_vs_dropin_s42.json",
+                                                  "D:\\vesuvius\\smooth_snap\\s214732\\score_A_vs_dropin_s42.json",
+                                                  "D:\\vesuvius\\smooth_snap\\s022814\\score_A_vs_dropin_s42.json"
+                                              ],
+                                       "43":  [
+                                                  "D:\\vesuvius\\smooth_snap\\s213127\\score_A_vs_dropin_s43.json",
+                                                  "D:\\vesuvius\\smooth_snap\\s214732\\score_A_vs_dropin_s43.json",
+                                                  "D:\\vesuvius\\smooth_snap\\s022814\\score_A_vs_dropin_s43.json"
+                                              ]
+                                   },
+                   "A":  {
+                             "42":  [
+                                        "D:\\vesuvius\\smooth_snap\\s213127\\score_A_s42.json",
+                                        "D:\\vesuvius\\smooth_snap\\s214732\\score_A_s42.json",
+                                        "D:\\vesuvius\\smooth_snap\\s022814\\score_A_s42.json"
+                                    ],
+                             "43":  [
+                                        "D:\\vesuvius\\smooth_snap\\s213127\\score_A_s43.json",
+                                        "D:\\vesuvius\\smooth_snap\\s214732\\score_A_s43.json",
+                                        "D:\\vesuvius\\smooth_snap\\s022814\\score_A_s43.json"
+                                    ]
+                         }
+               }
+}

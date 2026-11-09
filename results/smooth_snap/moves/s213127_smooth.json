@@ -1,0 +1,29 @@
+{
+ "original": "data/0841/PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz",
+ "snapped": "smooth_snap/s213127/s213127_smooth.tifxyz",
+ "grid": [
+  211,
+  238
+ ],
+ "original_vertices": 36829,
+ "snapped_vertices": 36807,
+ "snapped_where_original_has_none": 0,
+ "moves": {
+  "vertices": 36807,
+  "mean": 0.2619585954245271,
+  "sd": 1.4396069231537847,
+  "mean_abs": 1.222549163520482,
+  "median_abs": 1.1297625295483158,
+  "p90_abs": 2.357492406376696,
+  "p99_abs": 3.2214682718060796,
+  "share_abs_over_5": 0.0,
+  "share_abs_over_10": 0.0,
+  "neighbour_r": 0.8712428950480536,
+  "tangential_mean": 0.00024077350801817173,
+  "smoothed_1_vertex": {
+   "sd": 1.1742044370223679,
+   "neighbour_r": 0.9269313146860132
+  },
+  "rest_sd": 0.41464829074475607
+ }
+}

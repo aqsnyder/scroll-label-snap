@@ -1,0 +1,55 @@
+{
+ "face": 0.5,
+ "step": 1.0,
+ "normal_sign": -1,
+ "threshold": 90.0,
+ "shape": [
+  21,
+  2664,
+  2020
+ ],
+ "renders": {
+  "traced": {
+   "path": "D:\\vesuvius\\smooth_snap\\s214732\\A_traced.zarr",
+   "pixels": 5378771,
+   "gap_outside": 0.4603497713511135,
+   "papyrus_inside": 0.5641588013321259,
+   "both": 0.17113649196070999,
+   "brighter_inside": 0.5126390396616625,
+   "mean_outside": 92.29320619896255,
+   "mean_inside": 94.19793276196366,
+   "render_offsets": {
+    "outside": 1.5,
+    "inside": -0.5
+   }
+  },
+  "dropin": {
+   "path": "D:\\vesuvius\\smooth_snap\\s214732\\A_dropin.zarr",
+   "pixels": 5378771,
+   "gap_outside": 0.5947451564678995,
+   "papyrus_inside": 0.6653979133895085,
+   "both": 0.32939234631851777,
+   "brighter_inside": 0.7082115970358285,
+   "mean_outside": 80.48484319187413,
+   "mean_inside": 103.0654212644487,
+   "render_offsets": {
+    "outside": 1.5,
+    "inside": -0.5
+   }
+  },
+  "smooth": {
+   "path": "D:\\vesuvius\\smooth_snap\\s214732\\A_smooth.zarr",
+   "pixels": 5378771,
+   "gap_outside": 0.5150118865443426,
+   "papyrus_inside": 0.6069384623364705,
+   "both": 0.22666218732866672,
+   "brighter_inside": 0.5961516115856206,
+   "mean_outside": 87.42112157219559,
+   "mean_inside": 98.14906434945827,
+   "render_offsets": {
+    "outside": 1.5,
+    "inside": -0.5
+   }
+  }
+ }
+}

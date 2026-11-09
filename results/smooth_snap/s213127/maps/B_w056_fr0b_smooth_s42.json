@@ -1,0 +1,44 @@
+{
+ "status": "done",
+ "argv": [
+  "D:\\vesuvius\\smooth_snap\\s213127\\B_w056_fr0b_smooth.zarr",
+  "D:\\vesuvius\\ink\\models\\hybrid_3d2d-seed42\\step-075000.pth",
+  "D:\\vesuvius\\smooth_snap\\s213127\\maps\\B_w056_fr0b_smooth_s42.tif",
+  "--device",
+  "cpu",
+  "--no-compile",
+  "--overlap",
+  "0.5",
+  "--blend-mode",
+  "hann",
+  "--batch-size",
+  "4",
+  "--loader-threads",
+  "4",
+  "--direction",
+  "forward"
+ ],
+ "villa_commit": "deb1b6953d6725966c57bfe40feddbcd14644858",
+ "infer_module": "D:\\vesuvius\\ink\\villa\\vesuvius\\src\\vesuvius\\ink_detection\\inference\\infer.py",
+ "python": "3.14.0",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "torch": "2.12.1+cpu",
+ "torch_threads": 16,
+ "numpy": "2.4.6",
+ "zarr": "3.2.1",
+ "started": "2026-11-04T17:45:23+00:00",
+ "seconds": 17.0,
+ "finished": "2026-11-04T17:45:40+00:00",
+ "outputs": [
+  {
+   "path": "D:\\vesuvius\\smooth_snap\\s213127\\maps\\B_w056_fr0b_smooth_s42.tif",
+   "shape": [
+    3249,
+    1508
+   ],
+   "dtype": "uint8",
+   "nonzero_fraction": 0.415,
+   "nonzero_mean": 80.93
+  }
+ ]
+}

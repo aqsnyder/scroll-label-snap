@@ -1,0 +1,14 @@
+{
+ "groups": {
+  "A": {
+   "42": [
+    "results/smooth_snap/s213127/score_A_s42.json",
+    "results/smooth_snap/s214732/score_A_s42.json"
+   ],
+   "43": [
+    "results/smooth_snap/s213127/score_A_s43.json",
+    "results/smooth_snap/s214732/score_A_s43.json"
+   ]
+  }
+ }
+}

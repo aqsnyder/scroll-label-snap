@@ -31,10 +31,14 @@ So, for now:
 - **Read the drift tests below as consistency** (does the snapper put a drifted label back where it was?), not as accuracy against the true face.
 - **The label-cube results** and their blind reviews below still stand for what they measured. None of these three tests looked at the cubes. The [November review](results/review_2026_11.md) did: snapped labels gain tunnels and merge sheets, and the drift test can't rank the snapper against a plain per-sample search.
 
-**Pre-registered next, not run yet.**
-- **A blind review at matched level** ([`results/ink_review_matched_plan.md`](results/ink_review_matched_plan.md)) asks whether snapped w052 maps are less legible or only dimmer.
-- **A labelled test of a smooth snap** on PHerc. 0841, at both seeds ([`results/smooth_snap_plan.md`](results/smooth_snap_plan.md)).
-- **The same ink tests on Chase Hendrick's released finesnap surfaces** ([`results/finesnap_ink_plan.md`](results/finesnap_ink_plan.md)): two labelled PHerc. 0841 segments and w052, as released, smoothed, and centred on the published depth.
+**Update, 9 November 2026.**
+- **A smooth snap made no detectable difference on PHerc. 0841's ink labels** (pre-registered; [`results/smooth_snap.md`](results/smooth_snap.md)).
+  - The smooth snap is the drop-in output with its moves smoothed over 1 vertex.
+  - Against the traced meshes it is +0.008 and +0.006 AUC at two model seeds, and a loss larger than 0.05 is excluded.
+  - It keeps the map level on all three targets, and 35–39% of the snapper's gain at the face.
+  - By the plan, it now goes on to a blind review of its maps. Until then it isn't offered for ink work.
+- **The same ink tests on Chase Hendrick's released finesnap surfaces** ([`results/finesnap_ink_plan.md`](results/finesnap_ink_plan.md)) ran on 4 November. Their results are being shared with him before they are posted here.
+- **A blind review at matched level** ([`results/ink_review_matched_plan.md`](results/ink_review_matched_plan.md)) asks whether snapped w052 maps are less legible or only dimmer. One of three reviewers has answered, and the key is still sealed.
 
 ![Chase's real drift test: snap_labels and four scroll-label-snap settings against a two-scan recto face on PHerc. 0139](results/independent_drift_test_chase.png)
 

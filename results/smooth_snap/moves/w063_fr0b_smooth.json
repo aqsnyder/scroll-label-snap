@@ -1,0 +1,29 @@
+{
+ "original": "data/0841/windings/w063_fr0b",
+ "snapped": "smooth_snap/windings/w063_fr0b_smooth.tifxyz",
+ "grid": [
+  66,
+  282
+ ],
+ "original_vertices": 14031,
+ "snapped_vertices": 14028,
+ "snapped_where_original_has_none": 0,
+ "moves": {
+  "vertices": 14028,
+  "mean": 0.9090705959041905,
+  "sd": 1.2727462833591674,
+  "mean_abs": 1.3291738104687807,
+  "median_abs": 1.2675242387049366,
+  "p90_abs": 2.4831339706841393,
+  "p99_abs": 3.290169221033138,
+  "share_abs_over_5": 0.0,
+  "share_abs_over_10": 0.0,
+  "neighbour_r": 0.870963587262666,
+  "tangential_mean": 0.0002439195837258601,
+  "smoothed_1_vertex": {
+   "sd": 1.0428627071787495,
+   "neighbour_r": 0.9293880573374562
+  },
+  "rest_sd": 0.3681213142988675
+ }
+}
