@@ -292,6 +292,21 @@ python tools/snap_segment.py out/w035_whole --segment <tifxyz URL> --volume <OME
 python tools/render_segment.py out/w035_whole/w035 out/w035_whole --volume <OME-Zarr URL> --cache zarr_cache   # before/after renders
 ```
 
+### Smoothing a snapped surface
+
+`tools/smooth_snap.py` takes an original mesh and a snapped one on the same vertex grid, from this snapper or any other, and smooths the snap's moves over the grid (1 vertex by default). The output is a drop-in mesh with the snap's large-scale correction and without its vertex-to-vertex bumps.
+
+- **Why:** those bumps are what lowered the ink model's map level ([`results/move_scale.md`](results/move_scale.md)).
+- **What it keeps, for this snapper:** the map level on w052 and on three PHerc. 0841 segments, and 35–43% of the snap's gain at the face ([`results/smooth_snap.md`](results/smooth_snap.md)).
+- **What isn't shown:** that a smoothed surface reads as well as the original. A blind review hasn't been done, so it isn't offered for ink work yet.
+- **The default scale** is being tested at 0.5 and 0.75 vertices ([`results/smoothing_tradeoff_plan.md`](results/smoothing_tradeoff_plan.md)).
+
+```bash
+python tools/smooth_snap.py out/smooth.tifxyz --original segment.tifxyz --snapped snapped.tifxyz --report out/smooth.json
+python tools/surface_moves.py out/moves.json --original segment.tifxyz --snapped snapped.tifxyz   # how rough are a snap's moves?
+python tools/face_step_sweep.py out/face.json --render original=orig.zarr --render smooth=smooth.zarr   # placement at the face, from renders
+```
+
 ## Setup
 
 ```bash
