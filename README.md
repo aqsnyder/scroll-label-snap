@@ -37,7 +37,8 @@ So, for now:
   - Against the traced meshes it is +0.008 and +0.006 AUC at two model seeds, and a loss larger than 0.05 is excluded.
   - It keeps the map level on all three targets, and 35–39% of the snapper's gain at the face.
   - By the plan, it now goes on to a blind review of its maps. Until then it isn't offered for ink work.
-- **The same ink tests on Chase Hendrick's released finesnap surfaces** ([`results/finesnap_ink_plan.md`](results/finesnap_ink_plan.md)) ran on 4 November. Their results are being shared with him before they are posted here.
+- **The same ink tests on Chase Hendrick's released finesnap surfaces** ([`results/finesnap_ink_plan.md`](results/finesnap_ink_plan.md)) ran on 4 November. Their results will be posted here once he has seen them.
+- **Pre-registered next** ([`results/smoothing_tradeoff_plan.md`](results/smoothing_tradeoff_plan.md)): how little smoothing keeps the map level, and how much of a snap's placement at the face it keeps, for both snappers.
 - **A blind review at matched level** ([`results/ink_review_matched_plan.md`](results/ink_review_matched_plan.md)) asks whether snapped w052 maps are less legible or only dimmer. One of three reviewers has answered, and the key is still sealed.
 
 ![Chase's real drift test: snap_labels and four scroll-label-snap settings against a two-scan recto face on PHerc. 0139](results/independent_drift_test_chase.png)
