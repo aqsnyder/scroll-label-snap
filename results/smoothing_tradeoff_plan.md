@@ -65,4 +65,4 @@ All results go into `results/smoothing_tradeoff.md`, whichever way they come out
 
 ## Amendments
 
-(None yet.)
+1. **11 November 2026, after part 1 ran and before any part 2 surface was made.** Our snapper's 1-vertex surface has an ink map at seed 42 only, so "keeps at both seeds" couldn't be read for it. Part 2 also makes its seed-43 map, with the same settings. Its render joins the map-level pixel set, which is then the pixels valid in all eleven renders, and it gets a row like the others. Nothing else changes.
